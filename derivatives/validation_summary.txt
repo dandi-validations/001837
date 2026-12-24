@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 194
+By severity:
+  INFO: 194
+By validator:
+  dandi: 194
+By standard:
+  DANDI-LAYOUT: 194
